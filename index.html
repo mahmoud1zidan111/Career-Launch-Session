@@ -1,0 +1,573 @@
+<!doctype html>
+
+<html dir="rtl" lang="ar">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Career Launch</title>
+    <link rel="icon" href="asetss/imges/icon.jpg" type="image/jpeg" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;400;600;700;900&amp;family=Inter:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="asetss/styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#334154",
+              "primary-container": "#1e3a8a",
+              "on-secondary-fixed-variant": "#005048",
+              "surface-container-high": "#e6e8ea",
+              "on-secondary-fixed": "#00201c",
+              "secondary-container": "#6df5e1",
+              "primary-fixed": "#dce1ff",
+              "on-primary": "#ffffff",
+              "surface-tint": "#4059aa",
+              "on-secondary-container": "#006f64",
+              background: "#f7f9fb",
+              "on-surface": "#191c1e",
+              "inverse-on-surface": "#eff1f3",
+              surface: "#f7f9fb",
+              "on-background": "#191c1e",
+              "tertiary-fixed-dim": "#b9c7df",
+              "on-primary-container": "#90a8ff",
+              "inverse-primary": "#b6c4ff",
+              secondary: "#14B8A6",
+              "surface-container": "#eceef0",
+              "surface-variant": "#e0e3e5",
+              "on-surface-variant": "#444651",
+              "secondary-fixed": "#71f8e4",
+              "on-secondary": "#ffffff",
+              tertiary: "#1d2b3d",
+              "on-tertiary-container": "#9eadc4",
+              "inverse-surface": "#2d3133",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed": "#0d1c2e",
+              "surface-container-highest": "#e0e3e5",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#3a485b",
+              "tertiary-fixed": "#d5e3fc",
+              "surface-dim": "#d8dadc",
+              "outline-variant": "#c5c5d3",
+              "primary-fixed-dim": "#b6c4ff",
+              outline: "#757682",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#264191",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f7f9fb",
+              "secondary-fixed-dim": "#4fdbc8",
+              primary: "#1E3A8A",
+              "on-primary-fixed": "#00164e",
+              "surface-container-low": "#f2f4f6",
+              error: "#ba1a1a",
+            },
+            fontFamily: {
+              headline: ["Cairo", "sans-serif"],
+              body: ["Cairo", "sans-serif"],
+              label: ["Cairo", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  <body id="top" class="bg-surface text-on-surface antialiased">
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_32px_48px_rgba(0,35,111,0.04)]"
+    >
+      <div
+        class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto w-full"
+      >
+        <a
+          class="text-xl font-black tracking-tighter text-blue-900 dark:text-blue-100 uppercase cursor-pointer"
+          href="#top"
+          data-i18n="logo"
+        >
+          Career Launch
+        </a>
+        <div
+          class="hidden md:flex items-center gap-8 font-inter text-sm font-medium tracking-tight"
+        >
+          <a
+            class="text-blue-900 dark:text-blue-100 font-bold border-b-2 border-teal-500 pb-1"
+            href="#"
+            data-i18n="navHome"
+            >Home</a
+          >
+          <a
+            class="text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-100 transition-colors"
+            href="#Benefits"
+            data-i18n="navBenefits"
+            >Benefits</a
+          >
+          <a
+            class="text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-100 transition-colors"
+            href="#Timeline"
+            data-i18n="navProcess"
+            >Process</a
+          >
+          <a
+            class="text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-blue-100 transition-colors"
+            href="#FAQ"
+            data-i18n="navTestimonials"
+            >Testimonials</a
+          >
+        </div>
+        <div class="flex items-center gap-4">
+          <button
+            class="flex items-center gap-1 bg-surface-container-high p-1 rounded-full"
+            data-lang-toggle
+          >
+            <span
+              class="material-symbols-outlined text-on-surface-variant px-1"
+              data-icon="language"
+              >language</span
+            >
+            <span class="text-xs font-bold text-primary px-2" data-lang-label
+              >AR</span
+            >
+          </button>
+          <button
+            class="bg-primary text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all hover:scale-95 duration-200"
+            data-i18n="navBookWhatsApp"
+            data-whatsapp
+          >
+            Book via WhatsApp
+          </button>
+        </div>
+      </div>
+    </nav>
+    <main class="pt-24">
+      <!-- Hero Section -->
+      <section
+        class="px-8 py-16 md:py-24 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12"
+      >
+        <div class="flex-1 space-y-8 text-right">
+          <h1
+            class="text-5xl md:text-6xl font-black text-primary leading-tight tracking-tight"
+          >
+            <span data-i18n="heroHeadline">أطلق مسيرتك المهنية</span> <br />
+            <span class="text-secondary" data-i18n="heroHeadlineColor"
+              >بخطوات واثقة</span
+            >
+          </h1>
+          <p
+            class="text-on-surface-variant text-lg max-w-xl leading-relaxed"
+            data-i18n="heroSubheadline"
+          >
+            جلسة استشارية مكثفة لتصميم خارطة طريق مهنية مخصصة تساعدك على الوصول
+            لأهدافك الوظيفية في وقت قياسي.
+          </p>
+          <div class="flex flex-wrap gap-4 justify-start">
+            <button
+              class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold flex items-center gap-3 hover:shadow-lg transition-all"
+              data-whatsapp
+            >
+              <span class="material-symbols-outlined">chat</span>
+              <span data-i18n="heroButtonBook">احجز عبر واتساب</span>
+            </button>
+            <a
+              class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-xl font-bold hover:bg-secondary-container/80 transition-all"
+              data-i18n="heroButtonExplore"
+              href="#Benefits"
+            >
+              استكشف خدماتنا
+            </a>
+          </div>
+        </div>
+        <div class="flex-1 relative">
+          <div
+            class="w-full aspect-square rounded-[3rem] overflow-hidden rotate-3 shadow-2xl"
+          >
+            <img
+              alt="Career Professional"
+              class="w-full h-full object-cover"
+              src="asetss/imges/unnamed.png"
+            />
+          </div>
+          <div
+            class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl max-w-[200px] -rotate-3 border border-surface-container-high"
+          >
+            <p class="text-primary font-black text-2xl" data-i18n="heroStat">
+              100+
+            </p>
+            <p class="text-on-surface-variant text-xs" data-i18n="heroStatDesc">
+              خريج نجحوا في الحصول على وظائف أحلامهم
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- About Section -->
+      <section class="bg-surface-container-low py-20 px-8">
+        <div
+          class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-center"
+        >
+          <div class="md:w-1/2">
+            <h2
+              class="text-4xl font-black text-primary mb-6"
+              data-i18n="aboutTitle"
+            >
+              ما هي جلسة Career Launch؟
+            </h2>
+            <div
+              class="space-y-6 text-on-surface-variant leading-loose text-lg"
+            >
+              <p data-i18n="aboutText1">
+                نحن لا نقدم مجرد نصائح، بل نبني معك استراتيجية متكاملة. تركز
+                جلستنا على تحديد نقاط قوتك وتوجيهها نحو الفرص الحقيقية في سوق
+                العمل المعاصر.
+              </p>
+              <p data-i18n="aboutText2">
+                بإشراف خبراء في الموارد البشرية، نضمن لك الحصول على رؤية واضحة
+                وأدوات عملية للتفوق في المقابلات الوظيفية وبناء سيرة ذاتية لا
+                تُقاوم.
+              </p>
+            </div>
+          </div>
+          <div class="md:w-1/2 grid grid-cols-2 gap-4">
+            <div
+              class="bg-surface-container-lowest p-8 rounded-3xl shadow-sm space-y-4"
+            >
+              <span
+                class="material-symbols-outlined text-secondary text-4xl"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >verified</span
+              >
+              <h4 class="font-bold text-primary" data-i18n="aboutBenefit1Title">
+                توجيه موثق
+              </h4>
+            </div>
+            <div
+              class="bg-surface-container-lowest p-8 rounded-3xl shadow-sm mt-8 space-y-4"
+            >
+              <span
+                class="material-symbols-outlined text-secondary text-4xl"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >tactic</span
+              >
+              <h4 class="font-bold text-primary" data-i18n="aboutBenefit2Title">
+                خطة استراتيجية
+              </h4>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Benefits Section (Bento Grid) -->
+      <section id="Benefits" class="py-24 px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2
+            class="text-4xl font-black text-primary mb-4"
+            data-i18n="benefitsTitle"
+          >
+            مميزات الجلسة
+          </h2>
+          <p class="text-on-surface-variant" data-i18n="benefitsSubtitle">
+            كل ما تحتاجه لتغيير مسارك المهني في مكان واحد
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div
+            class="md:col-span-2 bg-white p-10 rounded-[2.5rem] shadow-sm flex flex-col justify-between border-t-4 border-secondary"
+          >
+            <div class="space-y-4">
+              <span class="material-symbols-outlined text-primary text-5xl"
+                >description</span
+              >
+              <h3
+                class="text-2xl font-bold text-primary"
+                data-i18n="benefit1Title"
+              >
+                تطوير السيرة الذاتية
+              </h3>
+              <p class="text-on-surface-variant" data-i18n="benefit1Desc">
+                تحويل سيرتك الذاتية التقليدية إلى أداة تسويقية تجذب انتباه مديري
+                التوظيف في غضون ثوانٍ.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-primary text-on-primary p-10 rounded-[2.5rem] shadow-lg flex flex-col justify-between"
+          >
+            <div class="space-y-4">
+              <span class="material-symbols-outlined text-secondary text-5xl"
+                >psychology</span
+              >
+              <h3 class="text-2xl font-bold" data-i18n="benefit2Title">
+                محاكاة المقابلات
+              </h3>
+              <p class="opacity-80" data-i18n="benefit2Desc">
+                تدريب عملي على أصعب الأسئلة وكيفية الإجابة عليها بثقة واحترافية.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-low p-10 rounded-[2.5rem] shadow-sm space-y-4"
+          >
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >network_node</span
+            >
+            <h3
+              class="text-xl font-bold text-primary"
+              data-i18n="benefit3Title"
+            >
+              شبكة العلاقات
+            </h3>
+            <p class="text-sm text-on-surface-variant" data-i18n="benefit3Desc">
+              استراتيجيات بناء شبكة علاقات مهنية قوية على لينكد إن.
+            </p>
+          </div>
+          <div
+            class="bg-surface-container-low p-10 rounded-[2.5rem] shadow-sm space-y-4"
+          >
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >target</span
+            >
+            <h3
+              class="text-xl font-bold text-primary"
+              data-i18n="benefit4Title"
+            >
+              تحديد المسار
+            </h3>
+            <p class="text-sm text-on-surface-variant" data-i18n="benefit4Desc">
+              مساعدتك في اختيار التخصص الأنسب لمهاراتك وتطلعاتك.
+            </p>
+          </div>
+          <div
+            class="bg-surface-container-low p-10 rounded-[2.5rem] shadow-sm space-y-4"
+          >
+            <span class="material-symbols-outlined text-primary text-4xl"
+              >trending_up</span
+            >
+            <h3
+              class="text-xl font-bold text-primary"
+              data-i18n="benefit5Title"
+            >
+              التفاوض على الراتب
+            </h3>
+            <p class="text-sm text-on-surface-variant" data-i18n="benefit5Desc">
+              تعلم فنون التفاوض للحصول على العرض المالي الذي تستحقه.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- How it works (Timeline) -->
+      <section id="Timeline" class="bg-primary py-24 px-8 text-on-primary">
+        <div class="max-w-7xl mx-auto">
+          <h2
+            class="text-4xl font-black mb-16 text-center"
+            data-i18n="processTitle"
+          >
+            كيف نبدأ؟
+          </h2>
+          <div class="relative flex flex-col md:flex-row gap-12">
+            <div
+              class="absolute top-1/2 left-0 w-full h-1 bg-white/10 hidden md:block -translate-y-1/2"
+            ></div>
+            <div
+              class="relative z-10 flex-1 bg-white/5 backdrop-blur-md p-8 rounded-3xl border border-white/10"
+            >
+              <div
+                class="w-12 h-12 bg-secondary text-on-secondary rounded-full flex items-center justify-center font-bold text-xl mb-6"
+              >
+                ١
+              </div>
+              <h3 class="text-xl font-bold mb-3" data-i18n="processStep1Title">
+                حجز الموعد
+              </h3>
+              <p class="opacity-70" data-i18n="processStep1Desc">
+                تواصل معنا عبر واتساب لتحديد الوقت المناسب لجلستك الاستشارية.
+              </p>
+            </div>
+            <div
+              class="relative z-10 flex-1 bg-white/5 backdrop-blur-md p-8 rounded-3xl border border-white/10"
+            >
+              <div
+                class="w-12 h-12 bg-secondary text-on-secondary rounded-full flex items-center justify-center font-bold text-xl mb-6"
+              >
+                ٢
+              </div>
+              <h3 class="text-xl font-bold mb-3" data-i18n="processStep2Title">
+                تحليل البيانات
+              </h3>
+              <p class="opacity-70" data-i18n="processStep2Desc">
+                نقوم بمراجعة خلفيتك المهنية وسيرتك الحالية قبل الجلسة لضمان
+                الفعالية.
+              </p>
+            </div>
+            <div
+              class="relative z-10 flex-1 bg-white/5 backdrop-blur-md p-8 rounded-3xl border border-white/10"
+            >
+              <div
+                class="w-12 h-12 bg-secondary text-on-secondary rounded-full flex items-center justify-center font-bold text-xl mb-6"
+              >
+                ٣
+              </div>
+              <h3 class="text-xl font-bold mb-3" data-i18n="processStep3Title">
+                جلسة الإطلاق
+              </h3>
+              <p class="opacity-70" data-i18n="processStep3Desc">
+                جلسة مكثفة مدتها ٩٠ دقيقة نضع فيها النقاط على الحروف ونرسم
+                مستقبلك.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- FAQ Section -->
+      <section id="FAQ" class="py-24 px-8 max-w-4xl mx-auto">
+        <h2
+          class="text-3xl font-black text-primary mb-12 text-center"
+          data-i18n="faqTitle"
+        >
+          الأسئلة الشائعة
+        </h2>
+        <div class="space-y-4">
+          <div
+            class="bg-surface-container-low rounded-2xl p-6 transition-all hover:bg-surface-container cursor-pointer faq-item"
+          >
+            <div class="flex justify-between items-center">
+              <h4 class="font-bold text-primary" data-i18n="faq1Q">
+                كم مدة الجلسة الاستشارية؟
+              </h4>
+              <span class="material-symbols-outlined text-primary"
+                >expand_more</span
+              >
+            </div>
+            <div
+              class="mt-4 text-on-surface-variant leading-relaxed hidden faq-answer"
+              data-i18n="faq1A"
+            >
+              تستغرق الجلسة الأساسية ٩٠ دقيقة من العمل المكثف، مع إمكانية
+              المتابعة اللاحقة حسب الحاجة.
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-low rounded-2xl p-6 transition-all hover:bg-surface-container cursor-pointer faq-item"
+          >
+            <div class="flex justify-between items-center">
+              <h4 class="font-bold text-primary" data-i18n="faq2Q">
+                هل الجلسة مناسبة لحديثي التخرج؟
+              </h4>
+              <span class="material-symbols-outlined text-primary"
+                >expand_more</span
+              >
+            </div>
+            <div
+              class="mt-4 text-on-surface-variant leading-relaxed hidden faq-answer"
+              data-i18n="faq2A"
+            >
+              نعم، لدينا مسار خاص لحديثي التخرج يركز على كيفية اقتحام سوق العمل
+              دون خبرة سابقة.
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-low rounded-2xl p-6 transition-all hover:bg-surface-container cursor-pointer faq-item"
+          >
+            <div class="flex justify-between items-center">
+              <h4 class="font-bold text-primary" data-i18n="faq3Q">
+                كيف يمكنني الدفع؟
+              </h4>
+              <span class="material-symbols-outlined text-primary"
+                >expand_more</span
+              >
+            </div>
+            <div
+              class="mt-4 text-on-surface-variant leading-relaxed hidden faq-answer"
+              data-i18n="faq3A"
+            >
+              نوفر خيارات دفع مرنة تشمل التحويل البنكي، البطاقات الائتمانية،
+              وخدمات الدفع الإلكتروني المحلية.
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Final CTA -->
+      <section class="px-8 pb-24">
+        <div
+          class="max-w-7xl mx-auto hero-gradient rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden"
+        >
+          <div class="relative z-10 space-y-8">
+            <h2
+              class="text-4xl md:text-5xl font-black text-white"
+              data-i18n="ctaTitle"
+            >
+              هل أنت مستعد للقفزة القادمة؟
+            </h2>
+            <p
+              class="text-blue-100 text-lg max-w-2xl mx-auto"
+              data-i18n="ctaSubtitle"
+            >
+              لا تترك مستقبلك للصدفة. انضم إلى مئات المحترفين الذين غيروا مسارهم
+              بنجاح.
+            </p>
+            <button
+              class="bg-secondary text-on-secondary px-12 py-5 rounded-2xl font-black text-xl hover:scale-105 transition-all shadow-2xl flex items-center gap-4 mx-auto"
+              data-whatsapp
+            >
+              <span class="material-symbols-outlined">chat</span>
+              <span data-i18n="ctaButtonText">احجز جلستك الآن عبر واتساب</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 px-8">
+      <div
+        class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto"
+      >
+        <div class="text-lg font-bold text-blue-900 dark:text-blue-200">
+          Career Launch Session
+        </div>
+        <div
+          class="flex gap-8 font-inter text-xs text-slate-500 dark:text-slate-400"
+        >
+          <a
+            class="hover:text-teal-500 dark:hover:text-teal-300 transition-colors"
+            href="#"
+            data-i18n="footerPrivacy"
+            >Privacy Policy</a
+          >
+          <a
+            class="hover:text-teal-500 dark:hover:text-teal-300 transition-colors"
+            href="#"
+            data-i18n="footerTerms"
+            >Terms of Service</a
+          >
+          <a
+            class="hover:text-teal-500 dark:hover:text-teal-300 transition-colors"
+            href="#"
+            data-i18n="footerSupport"
+            >Contact Support</a
+          >
+        </div>
+        <p
+          class="font-inter text-xs text-slate-500 dark:text-slate-400"
+          data-i18n="footerCopy"
+        >
+          © 2024 Career Launch Session. جميع الحقوق محفوظة.
+        </p>
+      </div>
+    </footer>
+    <!-- Back to Top Button -->
+    <button
+      id="backToTop"
+      class="hidden fixed bottom-8 left-8 w-14 h-14 bg-primary text-on-primary rounded-full flex items-center justify-center shadow-lg hover:bg-blue-800 transition-all z-40"
+      aria-label="Back to top"
+    >
+      <span class="material-symbols-outlined text-2xl">arrow_upward</span>
+    </button>
+    <script src="app.js"></script>
+  </body>
+</html>
