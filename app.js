@@ -32,7 +32,7 @@ function applyTranslations(lang) {
   currentLang = lang;
   localStorage.setItem("lang", lang);
 
-  // تحديث lang/dir (لو عايز EN يبقى LTR)
+  //  lang/dir (EN ==> LTR)
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
